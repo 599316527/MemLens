@@ -1,5 +1,7 @@
 # MemLens
 
+⚠️ All codes were written by codex.
+
 `MemLens` is a small macOS CLI that aggregates memory by app. It is meant to answer the Activity Monitor gap where you can see process memory, but not the total memory footprint for an app plus the helper processes it launched.
 
 ## Build
